@@ -1,0 +1,16 @@
+# Local reports and Codex state
+outputs/
+.codex/
+.codex-usage-cn/
+*.jsonl
+*.jsonl.zst
+*.sqlite*
+*.csv
+*.lnk
+*.zip
+*.html
+!codex-usage-cn/assets/dashboard.html
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
