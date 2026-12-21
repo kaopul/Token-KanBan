@@ -1,0 +1,7 @@
+interface:
+  display_name: "用量看板 · 适用于 Codex"
+  short_description: "查看 Codex 剩余额度、消耗趋势、项目排行和 API 等价费用"
+  default_prompt: "使用 $codex-usage-cn 查看消耗并打开本机中文看板。"
+  icon_small: "./assets/usage-icon.svg"
+  icon_large: "./assets/usage-icon.svg"
+  brand_color: "#103C36"
